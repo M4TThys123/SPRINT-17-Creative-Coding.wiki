@@ -1,0 +1,84 @@
+# Creative-Coding Skeleton loader
+
+##  👀 Analyseren
+Ik ga een skeleton loader de de presieved performance zal verbeteren. Ik ga simpel beginnen in html, daarna ga ik dit in Svelte bouwen.
+
+### 👨‍💻 Techstack
+* Vanila HTML, CSS & JavaScript (versie 1)
+* Svelte Kit
+* 🖥️ VSCode
+
+
+## 🎨 Ontwerpen
+### Sketch
+
+### Skeleton loader + loaded state
+
+## 🔨 Bouwen
+### Sceleton loader template
+```HTML
+    <template id="card-template">
+      <div class="card">
+        <div class="header">
+          <img
+            class="header-img skeleton"
+            src="https://source.unsplash.com/100x100/?nature"
+          />
+          <div class="title" data-title>
+            <div class="skeleton skeleton-text"></div>
+            <div class="skeleton skeleton-text"></div>
+          </div>
+        </div>
+        <div data-body>
+          <div class="skeleton skeleton-text"></div>
+          <div class="skeleton skeleton-text"></div>
+          <div class="skeleton skeleton-text"></div>
+          <div class="skeleton skeleton-text"></div>
+        </div>
+      </div>
+    </template>
+```
+
+```CSS
+:root{
+    --skeleton-color-light:  hsl(200, 20%, 70%);
+    --skeleton-color-dark:  hsl(200, 20%, 95%);
+}
+.skeleton {
+  opacity: 0.7;
+  animation: skeleton-loading 1s linear infinite alternate;
+}
+
+.skeleton-text {
+  width: 100%;
+  height: 0.5rem;
+  margin-bottom: 0.25rem;
+  border-radius: 0.125rem;
+}
+
+.skeleton-text:last-child {
+  margin-bottom: 0;
+  width: 80%;
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-color: var(--skeleton-color-light);
+  }
+
+  100% {
+    background-color: var(--skeleton-color-dark);
+  }
+}
+
+img {
+    width: 50px;
+    height: 50px;
+}
+```
+
+
+
+## ⚙️ Integreren
+
+## ✨ Testen
