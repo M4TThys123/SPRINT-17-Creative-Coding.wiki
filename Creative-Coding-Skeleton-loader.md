@@ -14,6 +14,10 @@ Ik ga een skeleton loader de de presieved performance zal verbeteren. Ik ga simp
 
 # 🔨 Bouwen
 ## Versie 1 (`Vanila HTML, CSS & JavaScript`)
+```bash
+git checkout YouTube/Skeleton-loader
+```
+
 ### Sceleton loader template
 ```HTML
     <template id="card-template">
@@ -74,6 +78,11 @@ img {
     width: 50px;
     height: 50px;
 }
+```
+
+## Versie 2 (`Svelte`)
+```bash
+git checkout Svelte/Skeleton-loader
 ```
 
 
