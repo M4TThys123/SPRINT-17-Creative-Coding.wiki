@@ -1,6 +1,4 @@
-# Creative-Coding Skeleton loader
-
-##  👀 Analyseren
+#  👀 Analyseren
 Ik ga een skeleton loader de de presieved performance zal verbeteren. Ik ga simpel beginnen in html, daarna ga ik dit in Svelte bouwen.
 
 ### 👨‍💻 Techstack
@@ -9,12 +7,13 @@ Ik ga een skeleton loader de de presieved performance zal verbeteren. Ik ga simp
 * 🖥️ VSCode
 
 
-## 🎨 Ontwerpen
+# 🎨 Ontwerpen
 ### Sketch
 
 ### Skeleton loader + loaded state
 
-## 🔨 Bouwen
+# 🔨 Bouwen
+## Versie 1 (`Vanila HTML, CSS & JavaScript`)
 ### Sceleton loader template
 ```HTML
     <template id="card-template">
