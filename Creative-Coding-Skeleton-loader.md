@@ -12,8 +12,11 @@ Voor het kleuren thema van mijn opdracht heb ik de  mozilla web docs website geb
 
 # 🎨 Ontwerpen
 ### Sketch
+![Skeleton-Loader Schets](https://user-images.githubusercontent.com/70703948/208908376-ae8d2fc0-8fe6-41cb-846e-4377235f5b08.png)
+
 
 ### Skeleton loader + loaded state
+![Skeleton-Loader digitaal](https://user-images.githubusercontent.com/70703948/208908389-ee318d02-b88b-4367-bae5-c17ee1e6247d.png)
 
 # 🔨 Bouwen
 ## Versie 1 (`Vanila HTML, CSS & JavaScript`)
