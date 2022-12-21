@@ -6,6 +6,9 @@ Ik ga een skeleton loader de de presieved performance zal verbeteren. Ik ga simp
 * Svelte Kit
 * 🖥️ VSCode
 
+Voor het kleuren thema van mijn opdracht heb ik de  mozilla web docs website gebruikt voor inspiratie.
+[Link](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
+
 
 # 🎨 Ontwerpen
 ### Sketch
