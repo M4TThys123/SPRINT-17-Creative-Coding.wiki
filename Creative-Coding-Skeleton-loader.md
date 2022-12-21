@@ -92,6 +92,6 @@ git checkout Svelte/Skeleton-loader
 
 
 
-## ⚙️ Integreren
+# ⚙️ Integreren
 
-## ✨ Testen
+# ✨ Testen
