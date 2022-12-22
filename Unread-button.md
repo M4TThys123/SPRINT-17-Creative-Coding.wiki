@@ -1,4 +1,7 @@
-## Ontwerpfase
+#  👀 Analyseren
+
+# 🎨 Ontwerpen
+### Sketch
 ![Nav1 – 1](https://user-images.githubusercontent.com/70703948/206436015-b75e6b94-8773-4619-9523-a2a6be6b7852.png)
 
 ![Schermafbeelding 2022-12-07 om 01 16 26](https://user-images.githubusercontent.com/70703948/206054277-c48d2158-1342-4568-bcef-5ba82d8a23a3.png)
