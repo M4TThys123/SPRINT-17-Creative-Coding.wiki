@@ -1,10 +1,9 @@
 #  👀 Analyseren
-Ik ga een skeleton loader de de presieved performance zal verbeteren. Ik ga simpel beginnen in html, daarna ga ik dit in Svelte bouwen.
+Ik ga een skeleton loader de de perceived performance zal verbeteren. Ik ga simpel beginnen in html, daarna ga ik dit in Svelte bouwen.
 
 ### 👨‍💻 Techstack
 * Vanila HTML, CSS & JavaScript (versie 1)
-* Svelte Kit
-* 🖥️ VSCode
+* Vue.js CDN
 
 Voor het kleuren thema van mijn opdracht heb ik de  mozilla web docs website gebruikt voor inspiratie.
 [🌐 Link](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
